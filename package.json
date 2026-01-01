@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "keen-ui": "^1.0.1",
-    "vue": "^2.4.4",
+    "vue": "^3.0.0",
     "vue-d3-network": "^0.1.24",
     "vue-router": "^3.0.1",
     "vuex": "^3.0.1"
@@ -27,11 +27,11 @@
     "babel-preset-env": "^1.6.0",
     "babel-preset-stage-3": "^6.24.1",
     "cross-env": "^5.0.5",
-    "css-loader": "^0.28.7",
+    "css-loader": "^7.1.2",
     "file-loader": "^1.1.4",
-    "vue-loader": "^13.0.5",
-    "vue-template-compiler": "^2.4.4",
+    "vue-loader": "^17.4.2",
+    "vue-template-compiler": "^2.7.16",
     "webpack": "^3.6.0",
-    "webpack-dev-server": "^2.9.1"
+    "webpack-dev-server": "^5.2.1"
   }
 }
